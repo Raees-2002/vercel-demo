@@ -6,7 +6,7 @@ export default function Home() {
       <Head><title>Demo Next App</title></Head>
       <main style={{padding: 40, fontFamily: 'sans-serif'}}>
         <h1>Demo Next.js App</h1>
-        <p>Deployed via Git → Vercel (auto CI/CD)</p>
+        <p>Deployed via Git → Netlify (auto CI/CD)</p>
       </main>
     </>
   );
